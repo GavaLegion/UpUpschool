@@ -1,0 +1,582 @@
+<!DOCTYPE html>
+<html lang="uk">
+	<head>
+		<meta charset="UTF-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1" />
+		<title>Up Up School</title>
+
+		<!-- Шрифты -->
+		<link rel="preconnect" href="https://fonts.googleapis.com" />
+		<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+		<link
+			href="https://fonts.googleapis.com/css2?family=Montserrat:wght@800;900&family=Inter:wght@400;600;700;800&display=swap"
+			rel="stylesheet"
+		/>
+
+		<!-- Иконки вкладки -->
+		<link rel="icon" type="image/png" sizes="32x32" href="assets/logo.png" />
+		<link rel="icon" type="image/png" sizes="16x16" href="assets/logo.png" />
+		<link rel="apple-touch-icon" sizes="180x180" href="assets/logo.png" />
+		<meta name="theme-color" content="#6F36F6" />
+
+		<!-- Стили -->
+		<link rel="stylesheet" href="styles.css" />
+	</head>
+	<body>
+		<!-- Header -->
+		<header class="header">
+			<div class="container header__inner">
+				<a href="#top" class="logo" aria-label="UpUp School">
+					<img
+						src="assets/logo.png"
+						class="logo__img"
+						alt="UpUp School"
+						decoding="async"
+					/>
+				</a>
+
+				<nav class="nav">
+					<a href="about.html" class="nav__link">Про школу</a>
+					<a href="contacts.html" class="nav__link">Контакти</a>
+					<a href="tel:+380935986568" class="nav__phone">+380935986568</a>
+				</nav>
+
+				<a href="index.html#form" class="btn btn--pill btn--header"
+					>Записатись</a
+				>
+			</div>
+		</header>
+
+		<!-- Hero -->
+		<section class="hero" id="top">
+			<div class="container hero__row">
+				<div class="hero__text">
+					<h1 class="hero__title">
+						<span class="hero__title-line">85% уроку — це жива практика</span>
+						<span class="hero__title-line hero__title-line--accent"
+							>спілкування</span
+						>
+					</h1>
+					<div class="hero__desc">
+						<p>
+							В <span class="accent">Up Up School</span> ми робимо акцент на
+							реальне використання англійської мови.
+						</p>
+						<p>
+							На заняттях студенти постійно говорять, тренують вимову та вчаться
+							впевнено
+							<span class="accent">висловлювати</span> свої думки.
+						</p>
+					</div>
+				</div>
+
+				<div class="hero__right">
+					<img
+						class="cow"
+						src="assets/cow.png"
+						alt="Мила корова в худі"
+						loading="lazy"
+						decoding="async"
+					/>
+					<figure class="photo-card" aria-label="Фото викладачки">
+						<img
+							src="assets/teacher.png"
+							alt="Викладачка за ноутбуком у класі"
+							class="photo-card__img"
+							loading="lazy"
+							decoding="async"
+						/>
+					</figure>
+				</div>
+			</div>
+
+			<!-- Mid row -->
+			<div class="container hero__mid">
+				<div class="mid__left">
+					<img
+						src="assets/bear.png"
+						class="bear"
+						alt="Ведмідь персонаж"
+						loading="lazy"
+						decoding="async"
+					/>
+				</div>
+				<div class="mid__center">
+					<img
+						src="assets/fox.png"
+						class="fox"
+						alt="Лисиця персонаж"
+						loading="lazy"
+						decoding="async"
+					/>
+				</div>
+				<div class="mid__right">
+					<img
+						src="assets/book.png"
+						class="book"
+						alt="Книжка ілюстрація"
+						loading="lazy"
+						decoding="async"
+					/>
+				</div>
+
+				<!-- Мобільна загальна картинка (замість окремих тварин) -->
+				<div class="mid__group">
+					<img
+						src="assets/animals-group.png"
+						class="animals-group"
+						alt="Коровa, ведмедик і лисиця разом"
+						loading="lazy"
+						decoding="async"
+					/>
+				</div>
+			</div>
+
+			<!-- Волна -->
+			<div class="wave" aria-hidden="true">
+				<svg
+					viewBox="0 0 1920 90"
+					preserveAspectRatio="none"
+					xmlns="http://www.w3.org/2000/svg"
+				>
+					<path
+						d="M0,70 C320,110 640,30 960,70 C1280,110 1600,30 1920,70"
+						fill="none"
+						stroke="#6F36F6"
+						stroke-width="10"
+					/>
+				</svg>
+			</div>
+
+			<!-- CTA -->
+			<div id="trial" class="container cta-wrap">
+				<a class="btn btn--xl btn--cta">
+					Записатись на пробний урок
+					<span class="btn__icon"><span class="arrow">↓</span></span>
+				</a>
+			</div>
+		</section>
+
+		<!-- Promo banner -->
+		<section class="promo-banner promo-banner--solid" id="promo">
+			<img
+				src="assets/uk-flag.png"
+				alt=""
+				aria-hidden="true"
+				class="promo-banner__flag"
+				loading="lazy"
+				decoding="async"
+			/>
+			<img
+				src="assets/bear-laying.png"
+				alt=""
+				aria-hidden="true"
+				class="promo-banner__bear"
+				loading="lazy"
+				decoding="async"
+			/>
+
+			<div class="container promo-banner__inner">
+				<div class="promo-banner__left">
+					<h2 class="promo-banner__title">
+						Курси англійської мови в Up Up School
+					</h2>
+				</div>
+				<div class="promo-banner__right">
+					<p>
+						Мрієте вільно спілкуватися англійською без страху та пауз? Ви
+						вивчили граматику, але рідко використовуєте її в живому спілкуванні?
+						Саме час зруйнувати мовний бар’єр разом з Up Up School!
+					</p>
+					<p>
+						Навчальні програми побудовані так, що близько 85% заняття присвячено
+						практиці розмови. Ви одразу закріплюєте новий матеріал у
+						спілкуванні, активно говорите та поступово переходите до мислення
+						англійською.
+					</p>
+					<p>
+						Завдяки сучасному інтенсивному підходу ви помітно підвищите рівень
+						вже за кілька місяців — результат, на який в інших школах часто
+						витрачають роки.
+					</p>
+				</div>
+			</div>
+		</section>
+
+		<!-- Expandable banner -->
+		<section class="expand-banner" id="method">
+			<div class="container expand-banner__inner">
+				<header class="expand-banner__header">
+					<h2 class="expand-banner__title">
+						Чому курси англійської в Up Up School дають результат
+					</h2>
+					<button
+						class="expand-banner__toggle"
+						type="button"
+						aria-expanded="false"
+					>
+						Читати далі ↓
+					</button>
+				</header>
+
+				<div class="expand-banner__blocks">
+					<article class="expand-block">
+						<h3 class="expand-block__heading fg-heavy">
+							Методика, яка дає результат
+						</h3>
+						<div class="expand-block__content">
+							<p>
+								<strong
+									>Англійська — природно, впевнено, без зубріння ⚡️</strong
+								>
+							</p>
+							<p>
+								Ми навчаємо так, як мозок справді засвоює мову. Без нескінченних
+								таблиць і сухих правил.
+							</p>
+							<ul>
+								<li>🔹 Спочатку — розуміння на слух</li>
+								<li>🔹 Потім — вільне мовлення без перекладу в голові</li>
+								<li>🔹 Постійна практика вже з першого заняття</li>
+							</ul>
+							<p>
+								<strong>80% уроку — це жива розмовна англійська.</strong
+								><br />Мінімум теорії — максимум користі. Перші результати ви
+								відчуєте дуже швидко.
+							</p>
+						</div>
+					</article>
+
+					<article class="expand-block">
+						<h3 class="expand-block__heading fg-heavy">
+							Викладачі, які змушують говорити
+						</h3>
+						<div class="expand-block__content">
+							<p><strong>Не пояснюють — а залучають 💬</strong></p>
+							<p>
+								У UpUp School викладач — це ваш союзник. Це люди, які вміють:
+							</p>
+							<ul>
+								<li>пояснювати складне просто</li>
+								<li>мотивувати без тиску</li>
+								<li>створювати атмосферу, де не страшно говорити</li>
+							</ul>
+							<p>
+								Живі заняття, постійний діалог, підтримка та впевненість у
+								кожному кроці.<br />Тут вас не оцінюють — тут допомагають рости.
+							</p>
+						</div>
+					</article>
+
+					<article class="expand-block">
+						<h3 class="expand-block__heading fg-heavy">
+							Гнучкий формат навчання
+						</h3>
+						<div class="expand-block__content">
+							<p>
+								<strong>Курси, які підлаштовуються під ваше життя 🧭</strong>
+							</p>
+							<p>
+								Ми не працюємо за шаблоном. Up Up School — це навчання для
+								будь-якого рівня та цілі:
+							</p>
+							<ul class="expand-columns">
+								<li>✔️ з нуля</li>
+								<li>✔️ для школи або університету</li>
+								<li>✔️ для роботи та бізнесу</li>
+								<li>✔️ для подорожей</li>
+								<li>✔️ для співбесід і кар’єрного росту</li>
+							</ul>
+							<p>
+								Розвиваємо всі ключові навички — speaking, listening, reading,
+								writing — з фокусом на реальні ситуації, а не «ідеальні вправи з
+								підручника».
+							</p>
+						</div>
+					</article>
+
+					<article class="expand-block">
+						<h3 class="expand-block__heading fg-heavy">
+							Кому підійде Up Up School?
+						</h3>
+						<div class="expand-block__content">
+							<p><strong>Ці курси для вас, якщо ви:</strong></p>
+							<ul class="expand-columns">
+								<li>🚀 хочете заговорити, а не просто знати правила</li>
+								<li>🎯 плануєте нову роботу або розвиток у кар’єрі</li>
+								<li>🌍 подорожуєте або працюєте з іноземцями</li>
+								<li>🧠 давно «починали», але так і не заговорили</li>
+								<li>
+									📈 хочете реального прогресу, а не процесу заради процесу
+								</li>
+							</ul>
+							<p>Незалежно від старту — ми підберемо формат саме під вас.</p>
+						</div>
+					</article>
+
+					<article class="expand-block">
+						<h3 class="expand-block__heading fg-heavy">Готові почати?</h3>
+						<div class="expand-block__content">
+							<p>
+								<strong>Зробіть перший крок уже сьогодні.</strong><br />Залиште
+								заявку — і ми допоможемо вам перейти від «я розумію» до «я
+								впевнено говорю англійською».
+							</p>
+							<p>Не відкладайте результат. Почніть зараз ✨</p>
+						</div>
+					</article>
+				</div>
+			</div>
+		</section>
+
+		<!-- Lead form -->
+		<section class="lead-form" id="form">
+			<div class="container lead-form__inner">
+				<div class="lead-form__text">
+					<h2 class="lead-form__title">
+						Готові заговорити англійською <span class="accent">впевнено?</span>
+					</h2>
+					<p class="lead-form__desc">
+						Залиште заявку — і ми підкажемо, як досягти результату швидко та без
+						стресу.
+					</p>
+				</div>
+
+				<!-- Замените ТОЛЬКО разметку формы (внутри секции #form) на это -->
+				<form
+					id="lead-form"
+					class="form"
+					action="https://formspree.io/f/mgvgblgj"
+					method="POST"
+					autocomplete="on"
+				>
+					<!-- honeypot от спама (Formspree игнорирует лишние поля, это ок) -->
+					<input
+						type="text"
+						name="honeypot"
+						style="position: absolute; left: -9999px; opacity: 0"
+						tabindex="-1"
+						aria-hidden="true"
+					/>
+
+					<div class="form__row">
+						<label class="form__label">Ваше імʼя</label>
+						<input
+							class="form__input"
+							type="text"
+							name="name"
+							required
+							placeholder="Імʼя"
+						/>
+					</div>
+
+					<div class="form__row">
+						<label class="form__label">Телефон</label>
+						<input
+							class="form__input"
+							type="tel"
+							name="phone"
+							required
+							placeholder="+380..."
+						/>
+					</div>
+
+					<div class="form__row">
+						<label class="form__label">Напрямок (наприклад: подорожі)</label>
+						<input
+							class="form__input"
+							type="text"
+							name="goal"
+							placeholder="Ваш напрямок"
+						/>
+					</div>
+
+					<div class="form__row">
+						<label class="form__label">Месенджер</label>
+						<input
+							class="form__input"
+							type="text"
+							name="messenger"
+							placeholder="Telegram / Viber / WhatsApp"
+						/>
+					</div>
+
+					<button href="#form" class="btn btn--pill form__submit" type="submit">
+						Надіслати
+					</button>
+
+					<!-- Сообщения -->
+					<div id="form-success" class="form__success" hidden>
+						Дякуємо! Ми отримали вашу заявку. Ми зв’яжемося з вами найближчим
+						часом.
+					</div>
+					<div id="form-error" class="form__error" hidden>
+						На жаль, не вдалося надіслати форму. Спробуйте ще раз або напишіть
+						нам на email.
+					</div>
+				</form>
+
+				<img
+					src="assets/fox2.png"
+					alt=""
+					aria-hidden="true"
+					class="lead-form__decor"
+					loading="lazy"
+					decoding="async"
+				/>
+			</div>
+		</section>
+
+		<!-- Testimonials -->
+		<section class="testimonials" id="reviews">
+			<div class="container">
+				<h2 class="testimonials__title">Відгуки наших студентів</h2>
+				<div class="testimonials__grid">
+					<article class="testimonial">
+						<p class="testimonial__text">
+							Моя мета була «прокачати» розмовну мову для переїзду, дуже
+							задоволена школою і ні краплі не пошкодувала, що обрала саме її.
+							Школа дала мені необхідну практику та впевненість під час розмови.
+						</p>
+						<div class="testimonial__person">
+							<div class="testimonial__name">Sveta Petrenko</div>
+							<div class="testimonial__level">Upper‑Intermediate 2</div>
+						</div>
+					</article>
+
+					<article class="testimonial">
+						<p class="testimonial__text">
+							Дуже задоволений атмосферою. Викладач терплячий, уроки цікаві,
+							веселі, завжди ухожу з уроків з гарним і піднятим настроєм, навіть
+							коли вивчу до найвищого рівня мову, ходив би до вас і далі за цим
+							чудовим настроєм.
+						</p>
+						<div class="testimonial__person">
+							<div class="testimonial__name">Валентин Литовченко</div>
+							<div class="testimonial__level">Business English</div>
+						</div>
+					</article>
+
+					<article class="testimonial">
+						<p class="testimonial__text">
+							Подобається сучасний підхід та обговорення реальних тем, а не
+							взятих з підручника. Хоч я і прийшов вже з гарним рівнем знань та
+							базою, але я мав страх говорити, зараз же мова стала живішою та
+							впевненішою, за це дуже вдячний.
+						</p>
+						<div class="testimonial__person">
+							<div class="testimonial__name">Sidorov Dmitriy</div>
+							<div class="testimonial__level">Advanced</div>
+						</div>
+					</article>
+
+					<article class="testimonial">
+						<p class="testimonial__text">
+							Дуже сподобався комунікативний підхід. Ми не просто вчимо правила,
+							а постійно спілкуємося.
+						</p>
+						<div class="testimonial__person">
+							<div class="testimonial__name">Дарина Лисенко</div>
+							<div class="testimonial__level">Business English</div>
+						</div>
+					</article>
+
+					<article class="testimonial">
+						<p class="testimonial__text">
+							Я починав з нуля і не вірив, що зможу вивчити мову. Але завдяки
+							структурованій програмі та терплячому викладачу я вже можу
+							говорити та розуміти англомовні пісні та фільми. Дякую!
+						</p>
+						<div class="testimonial__person">
+							<div class="testimonial__name">Олена Бойко</div>
+							<div class="testimonial__level">Advanced</div>
+						</div>
+					</article>
+
+					<article class="testimonial">
+						<p class="testimonial__text">
+							Це мій перший досвід вивчення англійської, і я в захваті! Все дуже
+							доступно та зрозуміло. Величезне дякую викладачу!
+						</p>
+						<div class="testimonial__person">
+							<div class="testimonial__name">Nadiya Savchuk</div>
+							<div class="testimonial__level">Upper‑Intermediate 2</div>
+						</div>
+					</article>
+				</div>
+			</div>
+		</section>
+
+		<!-- Footer -->
+		<footer class="footer">
+			<div class="container footer__inner">
+				<p class="footer__text">Up Up School © 2025</p>
+			</div>
+		</footer>
+
+		<script>
+			// Expandable banner interaction
+			;(function () {
+				const toggle = document.querySelector('.expand-banner__toggle')
+				const blocks = document.querySelector('.expand-banner__blocks')
+				if (!toggle || !blocks) return
+
+				let expanded = false
+				toggle.addEventListener('click', () => {
+					expanded = !expanded
+					toggle.setAttribute('aria-expanded', String(expanded))
+					document
+						.querySelector('.expand-banner')
+						.classList.toggle('is-open', expanded)
+					toggle.textContent = expanded ? 'Згорнути ↑' : 'Читати далі ↓'
+				})
+			})()
+		</script>
+		<script>
+			;(function () {
+				const form = document.getElementById('lead-form')
+				if (!form) return
+
+				const successEl = document.getElementById('form-success')
+				const errorEl = document.getElementById('form-error')
+				const submitBtn = form.querySelector('.form__submit')
+
+				form.addEventListener('submit', async e => {
+					e.preventDefault()
+					successEl.hidden = true
+					errorEl.hidden = true
+					submitBtn && (submitBtn.disabled = true)
+
+					try {
+						// Отправляем на Formspree без редиректа
+						const res = await fetch(form.action, {
+							method: 'POST',
+							headers: { Accept: 'application/json' }, // важно для JSON-ответа Formspree
+							body: new FormData(form), // НЕ ставим Content-Type вручную
+						})
+
+						if (res.ok) {
+							form.reset()
+							successEl.hidden = false
+						} else {
+							// Попробуем прочитать ошибки Formspree
+							try {
+								const data = await res.json()
+								if (data && data.errors && data.errors.length) {
+									errorEl.textContent = data.errors
+										.map(e => e.message)
+										.join(' ')
+								}
+							} catch (_) {}
+							errorEl.hidden = false
+						}
+					} catch (err) {
+						errorEl.hidden = false
+					} finally {
+						submitBtn && (submitBtn.disabled = false)
+					}
+				})
+			})()
+		</script>
+	</body>
+</html>
